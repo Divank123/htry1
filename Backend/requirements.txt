@@ -1,0 +1,30 @@
+# Backend/requirements.txt
+
+# FastAPI Framework
+fastapi==0.104.1
+uvicorn==0.24.0
+
+# Database - SQLite (built into Python, no extra package needed)
+sqlalchemy==2.0.23
+
+# Data Validation & Settings
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+
+# Optional but Recommended for Development
+alembic==1.12.1           # Database migrations
+email-validator==2.1.0   # Email validation
+python-dotenv==1.0.0     # Environment variables
+
+Flask==2.3.3
+Flask-CORS==4.0.0
+Flask-JWT-Extended==4.5.3
+psycopg2-binary==2.9.9
+bcrypt==4.0.1
+python-dotenv==1.0.0
+
